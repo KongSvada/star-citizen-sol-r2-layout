@@ -69,6 +69,12 @@ Then save the result with **Save Control Settings**, and keep the sticks in the 
 - **To mine right after a quantum jump:** flick switch 15 (SCM), then switch 4 (mining mode), both on the right base.
 - **The 20–23 selector is unassigned on purpose.** It always holds one button down, and the game can read that as a new press when you Alt + Tab back in. That could pull the ship out of quantum.
 
+## Sharing
+
+Feel free to use, change and share this layout.
+
 ## Disclaimer
 
-This is an unofficial fan project. It is not affiliated with or endorsed by Cloud Imperium Games or Thrustmaster. Game updates can change bindings, so check the layout after a new patch.
+This is an unofficial fan project. It is not affiliated with or endorsed by Cloud Imperium Games or Thrustmaster. Star Citizen and Thrustmaster are trademarks of their respective owners.
+
+The layout is provided as is, and you use it at your own risk. Back up your own bindings before you load it. Game updates can change bindings, so check the layout after a new patch.
