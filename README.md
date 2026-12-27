@@ -23,8 +23,8 @@ Keyboard and mouse keep their default keys.
 
 ## Install
 
-1. Close Star Citizen.
-2. Copy `layout_SolR2_SC50_exported.xml` to this folder. Create `mappings` if it is missing.
+1. Download the layout: open [`layout_SolR2_SC50_exported.xml`](layout_SolR2_SC50_exported.xml) and click **Download raw file** (the arrow icon above the code).
+2. Close Star Citizen and copy the file to this folder. Create `mappings` if it is missing.
 
    ```
    C:\Program Files\Roberts Space Industries\StarCitizen\LIVE\user\client\0\controls\mappings
