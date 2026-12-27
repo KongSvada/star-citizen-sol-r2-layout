@@ -39,8 +39,20 @@
  <options type="joystick" instance="1" Product="Sol-R [R] Flightstick  {0422044F-0000-0000-0000-504944564944}"/>
  <modifiers />
  <actionmap name="seat_general">
+  <action name="v_close_all_doors">
+   <rebind input="js2_button12" activationMode="tap"/>
+  </action>
   <action name="v_light_amplification_toggle">
    <rebind input="js1_button13" activationMode="press"/>
+  </action>
+  <action name="v_lock_all_doors">
+   <rebind input="js2_button12" activationMode="delayed_press_medium"/>
+  </action>
+  <action name="v_lock_all_ports">
+   <rebind input="js2_button12" activationMode="delayed_press_medium"/>
+  </action>
+  <action name="v_open_all_doors">
+   <rebind input="js2_button13" activationMode="tap"/>
   </action>
   <action name="v_operator_mode_cycle_forward">
    <rebind input="js1_button36"/>
@@ -62,6 +74,12 @@
   </action>
   <action name="v_toggle_scan_mode">
    <rebind input="js1_button27"/>
+  </action>
+  <action name="v_unlock_all_doors">
+   <rebind input="js2_button13" activationMode="delayed_press_medium"/>
+  </action>
+  <action name="v_unlock_all_ports">
+   <rebind input="js2_button13" activationMode="delayed_press_medium"/>
   </action>
   <action name="v_view_look_behind">
    <rebind input="js2_button25"/>
@@ -406,10 +424,10 @@
    <rebind input="js2_button30"/>
   </action>
   <action name="v_weapon_countermeasure_decoy_burst_decrease">
-   <rebind input="js2_button13"/>
+   <rebind input="js1_button2"/>
   </action>
   <action name="v_weapon_countermeasure_decoy_burst_increase">
-   <rebind input="js2_button12"/>
+   <rebind input="js1_button1"/>
   </action>
   <action name="v_weapon_countermeasure_decoy_launch">
    <rebind input="js2_button26"/>
@@ -441,7 +459,10 @@
    <rebind input="js2_button41"/>
   </action>
   <action name="v_power_toggle">
-   <rebind input="js2_button8" activationMode="delayed_press"/>
+   <rebind input="js2_button8" activationMode="delayed_press_medium"/>
+  </action>
+  <action name="v_power_toggle_thrusters">
+   <rebind input="js2_button8" activationMode="tap"/>
   </action>
  </actionmap>
  <actionmap name="lights_controller">

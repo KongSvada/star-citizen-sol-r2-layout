@@ -65,7 +65,8 @@ Then save the result with **Save Control Settings**, and keep the sticks in the 
 
 ## Good to know
 
-- **Hold button 8 on the left stick** to turn ship power on or off. A short press does nothing, so you can't cut the power by accident.
+- **Button 8 on the left stick does two things.** A short press turns the thrusters on or off, so you can land and keep the rest of the ship powered. Hold it for half a second to turn all ship power on or off.
+- **Switch 12/13 on the left base handles doors and ports.** A short press up closes the doors, a short press down opens them. Hold it up for half a second to lock all doors and ports, or down to unlock them. Ports are the mounts for components and weapons, so unlock them before you swap parts with a tractor beam, and lock them again when you are done.
 - **To mine right after a quantum jump:** flick switch 15 (SCM), then switch 4 (mining mode), both on the right base.
 - **The 20–23 selector is unassigned on purpose.** It always holds one button down, and the game can read that as a new press when you Alt + Tab back in. That could pull the ship out of quantum.
 
